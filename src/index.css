@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+/* react-big-calendar base styles */
+.rbc-calendar {
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.rbc-calendar *,
+.rbc-calendar *:before,
+.rbc-calendar *:after {
+  box-sizing: inherit;
+}
+
+/* Override RBC event styles to remove default background */
+.rbc-event {
+  padding: 0 !important;
+  background-color: transparent !important;
+  border: none !important;
+}
+
+.rbc-event.rbc-selected {
+  background-color: transparent !important;
+}
+
+.rbc-event:focus {
+  outline: 2px solid #3b82f6 !important;
+  outline-offset: 2px;
+}
+
+/* Month view date cell */
+.rbc-date-cell {
+  padding: 4px 6px;
+}
+
+/* Today highlight */
+.rbc-today {
+  background-color: #eff6ff !important;
+}
+
+/* Off-range cells */
+.rbc-off-range-bg {
+  background-color: #f9fafb !important;
+}
+
+/* Time slot grid */
+.rbc-time-slot {
+  min-height: 20px;
+}
+
+/* Remove default RBC toolbar since we use custom */
+.rbc-toolbar {
+  display: none !important;
+}
+
+/* Allday row */
+.rbc-allday-cell {
+  background-color: #f8fafc;
+}
+
+/* Slot selection highlight */
+.rbc-slot-selection {
+  background-color: #bfdbfe !important;
+  opacity: 0.7;
+}
+
+.rbc-day-slot .rbc-time-slot:hover {
+  background-color: #f0f9ff;
+}
